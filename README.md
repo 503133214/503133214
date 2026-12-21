@@ -31,8 +31,8 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Other      5 hrs 48 mins         ████████████████████████░   95.85 %
-Markdown   15 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 %
+Other      3 hrs 44 mins         ███████████████████████▒░   93.71 %
+Markdown   15 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.29 %
 ```
 
 <!--END_SECTION:waka-->

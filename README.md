@@ -31,8 +31,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Other      1 hr 17 mins          █████████████████████░░░░   83.79 %
-Markdown   15 mins               ████░░░░░░░░░░░░░░░░░░░░░   16.21 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
